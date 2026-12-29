@@ -53,12 +53,13 @@ nav a.navig:hover{background:var(--ink);color:var(--bg);text-decoration:none}
 
 .menu{position:absolute;top:calc(100% + 2px);right:20px;z-index:10;min-width:320px;max-width:calc(100vw - 40px);background:var(--bg);border:2px solid var(--ink);border-radius:12px;box-shadow:6px 6px 0 var(--accent);padding:8px;overflow:hidden}
 .menu[hidden]{display:none}
-.menu a{position:relative;display:block;padding:12px 16px 12px 40px;font:600 1rem/1.3 var(--body);border-radius:8px}
-.menu a::before{content:"";position:absolute;left:15px;top:50%;width:10px;height:10px;margin-top:-5px;border-radius:50%;background:var(--accent);transition:transform .15s}
+.menu a{position:relative;display:flex;align-items:center;gap:14px;padding:8px 16px 8px 10px;font:600 1rem/1.3 var(--body);border-radius:8px}
 .menu a:hover,.menu a:focus-visible{background:var(--sand);color:#264653;text-decoration:none}
-.menu a:hover::before{transform:scale(1.35)}
 .menu a+a{margin-top:2px}
-@media (prefers-reduced-motion:reduce){.menu a::before{transition:none}}
+.mi{--ic:#264653;display:grid;place-items:center;flex:none;width:38px;height:38px;border-radius:50%;background:#F2EDE0}
+.mi svg{width:24px;height:24px}
+.menu a:hover .mi{background:#fff}
+.menu a>span:not(.mi){padding-top:.1em}
 #lang{display:flex;border:2px solid var(--ink);border-radius:10px;overflow:hidden;background:none;padding:0;cursor:pointer;font:800 1.15rem var(--head);color:var(--ink)}
 #lang span{padding:11px 15px 7px;line-height:1.2}
 html[lang="de"] #lang .l-de,html[lang="en"] #lang .l-en{background:#B23A3E;color:#fff}
@@ -168,6 +169,27 @@ footer{border-top:2px solid var(--ink);padding:24px 0 40px;font-size:.95rem;colo
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
 html[lang="de"] .en,html[lang="en"] .de{display:none}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* Handy: Navigationsleiste kompakt, damit alle Elemente (inkl. DE/EN) sichtbar bleiben */
+@media (max-width:480px){
+  nav .wrap{gap:6px;padding-left:14px;padding-right:14px}
+  nav .logo,nav .navig,nav .menubtn,nav #lang,nav .navvote{flex:none}
+  nav .logo{padding:2px 6px}
+  nav .logo img{height:34px}
+  nav .navig,nav .menubtn,nav #lang,nav .navvote.wahl-link{height:42px}
+  nav .navig,nav .menubtn{width:42px}
+  nav .navvote.wahl-link{width:42px;padding:0;gap:0;justify-content:center}
+  nav .navvote .wl-t{display:none}
+  nav .navvote .wl-ic{width:32px;height:32px}
+  #lang span{padding:7px 10px 5px}
+  .menu{right:14px}
+}
+@media (max-width:360px){
+  nav .wrap{gap:4px;padding-left:10px;padding-right:10px}
+  nav .logo img{height:30px}
+  nav .navig,nav .menubtn,nav #lang,nav .navvote.wahl-link{height:40px}
+  nav .navig,nav .menubtn,nav .navvote.wahl-link{width:40px}
+  #lang span{padding:7px 7px 5px}
+}
 </style>
 </head>
 <body id="top">
@@ -176,19 +198,19 @@ html[lang="de"] .en,html[lang="en"] .de{display:none}
   <div class="wrap">
     <a class="logo" href="#top" aria-label="campus COLLECTIVE – Start"><img src="logo.png" alt="campus COLLECTIVE" width="120" height="56"></a>
     <span class="navbadge"><span class="de" lang="de">Liste 7</span><span class="en" lang="en">List 7</span></span>
-    <a class="navvote wahl-link" href="#" target="_blank" rel="noopener" hidden><span class="wl-ic" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="#B23A3E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="17" width="24" height="11" rx="2.5"/><path d="M12 17h8"/><path d="M10 14V5.5a1.5 1.5 0 0 1 1.5-1.5h9A1.5 1.5 0 0 1 22 5.5V14"/><path d="m13 9 2.2 2.2L19.5 7"/></svg></span><span class="wl-t"><span class="de" lang="de">Hier wählen</span><span class="en" lang="en">Vote here</span></span></a>
+    <a class="navvote wahl-link" href="#" target="_blank" rel="noopener" aria-label="Hier wählen / Vote here" hidden><span class="wl-ic" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="#B23A3E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="17" width="24" height="11" rx="2.5"/><path d="M12 17h8"/><path d="M10 14V5.5a1.5 1.5 0 0 1 1.5-1.5h9A1.5 1.5 0 0 1 22 5.5V14"/><path d="m13 9 2.2 2.2L19.5 7"/></svg></span><span class="wl-t"><span class="de" lang="de">Hier wählen</span><span class="en" lang="en">Vote here</span></span></a>
     <button id="menubtn" class="menubtn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menü / Menu" title="Menü / Menu"><i aria-hidden="true"></i></button>
     <a class="navig" href="https://www.instagram.com/campus.collective.luh/" target="_blank" rel="noopener" aria-label="Instagram @campus.collective.luh"><svg class="ig" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></svg></a>
     <button id="lang" type="button"><span class="l-de">DE</span><span class="l-en">EN</span></button>
     <div id="menu" class="menu" hidden>
-      <a href="#warum"><span class="de" lang="de">Warum diese Liste?</span><span class="en" lang="en">Why this list?</span></a>
-      <a href="#studentisches"><span class="de" lang="de">Studentisches</span><span class="en" lang="en">Student matters</span></a>
-      <a href="#gewerkschaft"><span class="de" lang="de">Gewerkschaftliches</span><span class="en" lang="en">Trade unions</span></a>
-      <a href="#frieden"><span class="de" lang="de">Anti-Militarisierung</span><span class="en" lang="en">Anti-militarization</span></a>
-      <a href="#inklusion"><span class="de" lang="de">Inklusion &amp; Diversität</span><span class="en" lang="en">Inclusion &amp; diversity</span></a>
-      <a href="#hopo"><span class="de" lang="de">Hochschulpolitik</span><span class="en" lang="en">University politics</span></a>
-      <a href="#vollversammlung"><span class="de" lang="de">Vollversammlung</span><span class="en" lang="en">General assembly</span></a>
-      <a href="#unterstuetzt"><span class="de" lang="de">Unterstützt von</span><span class="en" lang="en">Supported by</span></a>
+      <a href="#warum"><span class="mi"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="var(--ic)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="10" r="4"/><path d="M8 26c0-5 3.5-8 8-8s8 3 8 8"/><circle cx="5.5" cy="13.5" r="3" stroke="#B23A3E"/><circle cx="26.5" cy="13.5" r="3" stroke="#B23A3E"/><path d="M1 25c0-3.5 2-5.5 4.5-5.5M31 25c0-3.5-2-5.5-4.5-5.5" stroke="#B23A3E"/></svg></span><span class="de" lang="de">Warum diese Liste?</span><span class="en" lang="en">Why this list?</span></a>
+      <a href="#studentisches"><span class="mi"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="var(--ic)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 6 30 12.5 16 19 2 12.5z"/><path d="M8 16.5V22c0 2 3.6 4 8 4s8-2 8-4v-5.5"/><path d="M30 12.5V21" stroke="#B23A3E"/></svg></span><span class="de" lang="de">Studentisches</span><span class="en" lang="en">Student matters</span></a>
+      <a href="#gewerkschaft"><span class="mi"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="var(--ic)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="3.5" width="20" height="25" rx="3"/><path d="M11 10h10M11 15h10"/><path d="m11 22 3 3 6-6" stroke="#B23A3E"/></svg></span><span class="de" lang="de">Gewerkschaftliches</span><span class="en" lang="en">Trade unions</span></a>
+      <a href="#frieden"><span class="mi"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="var(--ic)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="12"/><path d="M16 4v24"/><path d="m16 16-8.5 8.5M16 16l8.5 8.5" stroke="#B23A3E"/></svg></span><span class="de" lang="de">Anti-Militarisierung</span><span class="en" lang="en">Anti-militarization</span></a>
+      <a href="#inklusion"><span class="mi"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="var(--ic)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 27C6 20.5 3.5 15 3.5 10.8A6.6 6.6 0 0 1 16 8a6.6 6.6 0 0 1 12.5 2.8C28.5 15 26 20.5 16 27z" stroke="#B23A3E"/><path d="M9 11.5a3 3 0 0 1 3-2.5"/></svg></span><span class="de" lang="de">Inklusion &amp; Diversität</span><span class="en" lang="en">Inclusion &amp; diversity</span></a>
+      <a href="#hopo"><span class="mi"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="var(--ic)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h15a2.5 2.5 0 0 1 2.5 2.5v7A2.5 2.5 0 0 1 19 18h-8l-5 4v-4H4a2.5 2.5 0 0 1-2.5-2.5v-7A2.5 2.5 0 0 1 4 6z"/><path d="M25 12h2a2.5 2.5 0 0 1 2.5 2.5v6A2.5 2.5 0 0 1 27 23h-1v4l-4.5-4H14" stroke="#B23A3E"/></svg></span><span class="de" lang="de">Hochschulpolitik</span><span class="en" lang="en">University politics</span></a>
+      <a href="#vollversammlung"><span class="mi"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="var(--ic)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12v8h4l12 6V6L9 12z"/><path d="M9 20l1.5 7" /><path d="M25 12a5.5 5.5 0 0 1 0 8M28 8.5a10 10 0 0 1 0 15" stroke="#B23A3E"/></svg></span><span class="de" lang="de">Vollversammlung</span><span class="en" lang="en">General assembly</span></a>
+      <a href="#unterstuetzt"><span class="mi"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="var(--ic)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 3.5 3.9 8 8.8 1.2-6.4 6.1 1.6 8.7L16 23.2l-7.9 4.3 1.6-8.7-6.4-6.1 8.8-1.2z" stroke="#B23A3E"/></svg></span><span class="de" lang="de">Unterstützt von</span><span class="en" lang="en">Supported by</span></a>
     </div>
   </div>
 </nav>
