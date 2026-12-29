@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+(function(){var l;try{l=localStorage.getItem("cc-lang")}catch(e){}
+if(l!=="de"&&l!=="en"){l=/^de/i.test(navigator.language||"de")?"de":"en"}
+document.documentElement.lang=l})();
+</script>
+<title>campus COLLECTIVE (Liste 7) – Wahlprogramm zur 23. StuRa-Wahl an der LUH</title>
+<meta name="description" content="Das Wahlprogramm von Liste 7, campus COLLECTIVE, zur 23. StuRa-Wahl an der Leibniz Universität Hannover: bezahlbar, demokratisch, offen und solidarisch.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@500;700;800&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FEFEFD; --ink:#264653; --muted:#4F6670; --line:#E3DCCB;
+  --yellow:#F2EDE0; --pink:#B23A3E; --blue:#264653; --card:#FFFFFF; --sand:#F2EDE0; --accent:#B23A3E;
+  --head:"League Spartan","Helvetica Neue",Arial,sans-serif;
+  --body:"Montserrat","Segoe UI",Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#13242B;--ink:#F2EDE0;--muted:#B5C3C8;--line:#2F4650;--card:#1B323B;--blue:#3E6B7D;--yellow:#F2EDE0;--accent:#E0777B}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.7 var(--body)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+/* Navigation */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--ink)}
+nav .wrap{position:relative;display:flex;gap:8px 12px;align-items:center;min-height:78px}
+nav .logo{display:flex}
+nav .logo img{height:56px;width:auto;display:block}
+nav a{text-decoration:none;font-weight:600;font-size:.95rem;padding:6px 0}
+nav a:hover{text-decoration:underline;text-decoration-thickness:3px;text-decoration-color:var(--accent)}
+
+.navvote{background:#B23A3E;color:#fff;font:800 1.1rem var(--head);padding:11.75px 20px 8.25px;border-radius:8px;white-space:nowrap}
+nav a.navvote:hover{background:var(--ink);color:var(--bg);text-decoration:none}
+.menubtn{display:flex;align-items:center;justify-content:center;box-sizing:border-box;width:50px;padding:0;background:none;border:2px solid var(--ink);color:var(--ink);border-radius:8px;cursor:pointer}
+.menubtn:hover,.menubtn[aria-expanded="true"]{background:var(--ink);color:var(--bg)}
+.menubtn i{display:block;width:22px;height:2.5px;border-radius:2px;background:currentColor;box-shadow:0 7px 0 currentColor,0 -7px 0 currentColor}
+.navig-t{padding-top:.18em}
+.navig{display:flex;align-items:center;justify-content:center;gap:10px;border:2px solid var(--ink);border-radius:8px;padding:0;width:50px;font:800 1.15rem var(--head);color:var(--ink)}
+.navig,.menubtn,#lang,.navvote{box-sizing:border-box;height:50px}
+.navvote{display:flex;align-items:center}
+#lang span{display:flex;align-items:center}
+nav a.navig:hover{background:var(--ink);color:var(--bg);text-decoration:none}
+
+.menu{position:absolute;top:calc(100% + 2px);right:20px;z-index:10;min-width:320px;max-width:calc(100vw - 40px);background:var(--bg);border:2px solid var(--ink);border-radius:12px;box-shadow:6px 6px 0 var(--accent);padding:8px;overflow:hidden}
+.menu[hidden]{display:none}
+.menu a{position:relative;display:block;padding:12px 16px 12px 40px;font:600 1rem/1.3 var(--body);border-radius:8px}
+.menu a::before{content:"";position:absolute;left:15px;top:50%;width:10px;height:10px;margin-top:-5px;border-radius:50%;background:var(--accent);transition:transform .15s}
+.menu a:hover,.menu a:focus-visible{background:var(--sand);color:#264653;text-decoration:none}
+.menu a:hover::before{transform:scale(1.35)}
+.menu a+a{margin-top:2px}
+@media (prefers-reduced-motion:reduce){.menu a::before{transition:none}}
+#lang{display:flex;border:2px solid var(--ink);border-radius:10px;overflow:hidden;background:none;padding:0;cursor:pointer;font:800 1.15rem var(--head);color:var(--ink)}
+#lang span{padding:11px 15px 7px;line-height:1.2}
+html[lang="de"] #lang .l-de,html[lang="en"] #lang .l-en{background:#B23A3E;color:#fff}
+#lang:hover{box-shadow:0 0 0 3px var(--line)}
+@media (max-width:560px){nav .navbadge{display:none}nav .logo{margin-right:auto}nav .logo img{height:46px}.navig,.menubtn,#lang,.navvote,.navbadge{height:44px}.navig{width:44px}.menubtn,#lang{font-size:1rem}.menubtn{width:44px;padding:0}#lang span{padding:7px 11px}nav .wrap{min-height:66px}}
+
+/* Hero */
+.hero{padding:56px 0 40px}
+.hero-row{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;margin:0 0 24px}
+.hero-logo{display:block;width:min(420px,100%);height:auto;height:auto;margin:0 0 24px}
+.listbadge{display:inline-block;background:#B23A3E;color:#fff;font:800 clamp(1.8rem,6vw,3rem)/.95 var(--head);letter-spacing:-.02em;padding:.245em .5em .055em;border-radius:12px}
+.listbadge.big{font-size:clamp(2.4rem,9vw,4.5rem);margin:0 0 18px}
+.navbadge{margin-right:auto;white-space:nowrap;display:flex;align-items:center;box-sizing:border-box;height:50px;background:var(--blue);color:#F2EDE0;font:800 1.45rem var(--head);padding:3.75px 22px 0;border-radius:8px}
+.hero p.kicker{font-weight:600;color:var(--muted);margin:0 0 18px}
+.stripes{display:flex;flex-direction:column;gap:10px;margin:0 0 28px}
+.stripes>span{font:800 clamp(2.4rem,9vw,5.6rem)/.9 var(--head);letter-spacing:-.03em;padding:.088em .25em .072em;width:fit-content}
+.stripes>span:nth-child(1){background:#F2EDE0;color:#264653}
+.stripes>span:nth-child(2){background:#B23A3E;color:#fff;margin-left:clamp(12px,5vw,64px)}
+.stripes>span:nth-child(3){background:#264653;color:#fff;margin-left:clamp(24px,10vw,128px)}
+@media (prefers-color-scheme:dark){.stripes>span:nth-child(3){background:#3E6B7D}}
+@supports (text-box:trim-both cap alphabetic){
+  /* Schrift unabhängig von Schriftmetriken exakt mittig (Oberkante Versalien bis Grundlinie) */
+  .stripes>span{text-box:trim-both cap alphabetic;line-height:1;padding:.26em .3em .26em}
+  .listbadge{text-box:trim-both cap alphabetic;line-height:1;padding:.36em .55em}
+  /* Englisch hat Unterlängen (g, y): Text etwas höher setzen, damit er optisch mittig wirkt */
+  html[lang="en"] .stripes>span{padding-top:.24em;padding-bottom:.34em}
+}
+.hero h1{font:500 clamp(1.2rem,2.6vw,1.6rem)/1.15 var(--head);margin:0 0 14px;max-width:40ch}
+.hero p.lead{max-width:62ch;color:var(--muted);margin:0 0 24px}
+.btn{display:inline-block;background:var(--ink);color:var(--bg);font-weight:600;padding:12.75px 22px 11.25px;text-decoration:none;border-radius:6px}
+.btn:hover{background:#B23A3E;color:#fff}
+.btn.red{background:#B23A3E;color:#fff;margin-left:10px}
+.btn.red:hover{background:var(--ink);color:var(--bg)}
+.vote .btn.red,.hero .btn.red,.promise .btn.red{margin-left:0}
+.promise .btn.red{margin-top:26px}
+.wahl-link{display:inline-flex;align-items:center;gap:12px;font:800 1.15rem var(--head);text-decoration:none}
+.wl-ic{display:grid;place-items:center;flex:none;width:36px;height:36px;border-radius:50%;background:#F2EDE0}
+.wl-ic svg{width:22px;height:22px}
+.wl-t{padding-top:.18em;white-space:nowrap}
+.wl-ar{width:20px;height:20px;flex:none;transition:transform .15s}
+.btn.wahl-link{padding:10px 28px 10px 10px;border-radius:999px;box-shadow:4px 4px 0 var(--ink);transition:transform .12s,box-shadow .12s,background .12s}
+.btn.wahl-link:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+.btn.wahl-link:hover .wl-ar,.navvote:hover .wl-ar{transform:translateX(4px)}
+.promise .btn.wahl-link,.promise .btn.wahl-link:hover{box-shadow:4px 4px 0 #264653}
+.promise .btn.wahl-link:hover{box-shadow:2px 2px 0 #264653;background:#264653;color:#F2EDE0}
+.navvote.wahl-link{gap:10px;padding:0 22px 0 8px;border-radius:999px;font-size:1.1rem}
+.navvote .wl-ic{width:32px;height:32px}
+.navvote .wl-ic svg{width:20px;height:20px}
+.navvote .wl-ar{width:18px;height:18px}
+@media (prefers-reduced-motion:reduce){.btn.wahl-link,.wl-ar{transition:none}}
+.hero .btn.wahl-link{gap:16px;padding:13px 36px 13px 13px;font-size:clamp(1.3rem,3.4vw,1.7rem);box-shadow:5px 5px 0 var(--ink)}
+.hero .btn.wahl-link:hover{box-shadow:2px 2px 0 var(--ink)}
+.hero .wl-ic{width:54px;height:54px}
+.hero .wl-ic svg{width:34px;height:34px}
+@media (max-width:560px){.hero .btn.wahl-link{gap:14px;padding:12px 30px 12px 12px}.hero .wl-ic{width:52px;height:52px}.hero .wl-ic svg{width:32px;height:32px}}
+.wahl-link[hidden]{display:none}
+
+/* Abschnitte */
+section{padding:44px 0;border-top:2px solid var(--ink)}
+.grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:32px}
+@media (max-width:760px){.grid{grid-template-columns:1fr;gap:16px}}
+.intro{position:sticky;top:98px;align-self:start}
+@media (max-width:760px){.intro{position:static}}
+h2{font:800 clamp(1.7rem,4vw,2.4rem)/1 var(--head);letter-spacing:-.02em;margin:0 0 10px}
+.intro p{margin:0;color:var(--muted)}
+.tag{display:inline-block;width:44px;height:10px;margin-bottom:14px}
+.badge{--ic:#264653;display:grid;place-items:center;width:88px;height:88px;margin-bottom:16px;background:#F2EDE0;border-radius:58% 42% 55% 45%/48% 56% 44% 52%}
+.badge.t2{border-radius:46% 54% 42% 58%/56% 44% 56% 44%}
+.badge.t3{border-radius:52% 48% 60% 40%/42% 58% 42% 58%}
+.badge.t1,.badge.t2,.badge.t3{background-color:#F2EDE0}
+.badge svg{width:54px;height:54px}
+.promise .badge{--ic:#F2EDE0;background:#264653;margin-bottom:20px}
+
+details{background:var(--card);border:2px solid var(--ink);border-radius:8px;margin:0 0 12px}
+summary{cursor:pointer;list-style:none;padding:14px 18px;font:800 1.08rem/1.15 var(--head);display:flex;gap:12px;justify-content:space-between;align-items:baseline}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.4rem;line-height:1}
+details[open] summary::after{content:"–"}
+details[open] summary{border-bottom:2px solid var(--line)}
+details p{margin:0;padding:14px 18px 18px;max-width:64ch}
+.openall{background:none;border:0;color:var(--muted);font:600 .95rem var(--body);text-decoration:underline;cursor:pointer;padding:0;margin:0 0 14px}
+
+/* Versprechen */
+.promise{background:#F2EDE0;color:#264653;border-top:2px solid #B23A3E;border-bottom:2px solid #B23A3E}
+.promise .wrap{padding-top:56px;padding-bottom:56px}
+.promise h2{font-size:clamp(2rem,6vw,3.6rem)}
+.promise p{max-width:56ch;font-size:1.2rem;margin:0}
+
+.supporters ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px clamp(12px,3vw,40px);list-style:none;padding:0;margin:0}
+.supporters li{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:12px;text-align:center;min-width:0}
+.supporters li img{display:block;width:100%;max-width:none;height:auto;aspect-ratio:180/128;object-fit:contain;background:#F2EDE0;border-radius:14px;padding:clamp(8px,2vw,20px)}
+.supporters li>span{font:800 clamp(.8rem,2.2vw,1.3rem)/1.1 var(--head);letter-spacing:-.01em;overflow-wrap:anywhere}
+.minilogos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px clamp(10px,2.5vw,24px);list-style:none;padding:0;margin:30px 0 0}
+.minilogos img{display:block;width:100%;height:auto;aspect-ratio:124/88;object-fit:contain;background:#F2EDE0;border-radius:10px;padding:clamp(4px,1.2vw,10px)}
+
+.vote{text-align:center;padding:56px 0}
+.cta{display:flex;flex-wrap:wrap;gap:12px 14px;justify-content:center}
+.btn.insta{display:inline-flex;align-items:center;gap:10px;margin-left:0;border-radius:999px;padding:15px 28px 15px 22px;box-shadow:4px 4px 0 #B23A3E;transition:transform .12s,box-shadow .12s}
+.btn.insta:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 #B23A3E}
+.foot-ig{display:inline-flex;align-items:center;gap:8px;margin-right:auto}
+.foot-ig:hover{color:var(--ink)}
+.ig{flex:none}
+.vote h2{font-size:clamp(2rem,6vw,3.4rem)}
+.vote p{max-width:44ch;margin:0 auto 20px;color:var(--muted)}
+
+footer{border-top:2px solid var(--ink);padding:24px 0 40px;font-size:.95rem;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+html[lang="de"] .en,html[lang="en"] .de{display:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body id="top">
+
+<nav aria-label="Hauptnavigation">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="campus COLLECTIVE – Start"><img src="logo.png" alt="campus COLLECTIVE" width="120" height="56"></a>
+    <span class="navbadge"><span class="de" lang="de">Liste 7</span><span class="en" lang="en">List 7</span></span>
+    <a class="navvote wahl-link" href="#" target="_blank" rel="noopener" hidden><span class="wl-ic" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="#B23A3E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="17" width="24" height="11" rx="2.5"/><path d="M12 17h8"/><path d="M10 14V5.5a1.5 1.5 0 0 1 1.5-1.5h9A1.5 1.5 0 0 1 22 5.5V14"/><path d="m13 9 2.2 2.2L19.5 7"/></svg></span><span class="wl-t"><span class="de" lang="de">Hier wählen</span><span class="en" lang="en">Vote here</span></span></a>
+    <button id="menubtn" class="menubtn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menü / Menu" title="Menü / Menu"><i aria-hidden="true"></i></button>
+    <a class="navig" href="https://www.instagram.com/campus.collective.luh/" target="_blank" rel="noopener" aria-label="Instagram @campus.collective.luh"><svg class="ig" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></svg></a>
+    <button id="lang" type="button"><span class="l-de">DE</span><span class="l-en">EN</span></button>
+    <div id="menu" class="menu" hidden>
+      <a href="#warum"><span class="de" lang="de">Warum diese Liste?</span><span class="en" lang="en">Why this list?</span></a>
+      <a href="#studentisches"><span class="de" lang="de">Studentisches</span><span class="en" lang="en">Student matters</span></a>
+      <a href="#gewerkschaft"><span class="de" lang="de">Gewerkschaftliches</span><span class="en" lang="en">Trade unions</span></a>
+      <a href="#frieden"><span class="de" lang="de">Anti-Militarisierung</span><span class="en" lang="en">Anti-militarization</span></a>
+      <a href="#inklusion"><span class="de" lang="de">Inklusion &amp; Diversität</span><span class="en" lang="en">Inclusion &amp; diversity</span></a>
+      <a href="#hopo"><span class="de" lang="de">Hochschulpolitik</span><span class="en" lang="en">University politics</span></a>
+      <a href="#vollversammlung"><span class="de" lang="de">Vollversammlung</span><span class="en" lang="en">General assembly</span></a>
+      <a href="#unterstuetzt"><span class="de" lang="de">Unterstützt von</span><span class="en" lang="en">Supported by</span></a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <img class="hero-logo" src="logo.png" alt="campus COLLECTIVE" width="420" height="196">
+    <p class="kicker"><span class="de" lang="de">Wahlprogramm zur 23. StuRa-Wahl an der LUH</span><span class="en" lang="en">Election manifesto for the 23rd StuRa election at LUH</span></p>
+    <div class="stripes" aria-hidden="true"><span><span class="de" lang="de">Gemeinsam.</span><span class="en" lang="en">Together.</span></span><span><span class="de" lang="de">Solidarisch.</span><span class="en" lang="en">In solidarity.</span></span><span><span class="de" lang="de">Studentisch.</span><span class="en" lang="en">By students.</span></span></div>
+    <h1><span class="de" lang="de">Gemeinsam. Solidarisch. Studentisch.<br>Eine Hochschule für alle Studierenden.</span><span class="en" lang="en">Together. In solidarity. By students.<br>A university for all students.</span></h1>
+    <p class="lead"><span class="de" lang="de">Wir sind eine Liste aus verschiedenen Bündnissen, Gruppen und Einzelpersonen, die an der Uni aktiv sind. Was uns eint: Wir wollen eine Hochschule, die für alle Studierenden da ist – bezahlbar, demokratisch, offen und solidarisch. Dazu braucht es eine Hochschulpolitik, die zusammenarbeitet, statt sich gegenseitig auszubremsen.</span><span class="en" lang="en">We are a list made up of various alliances, groups and individuals who are active at the university. What unites us: we want a university that is there for all students – affordable, democratic, open and in solidarity. This requires a university politics that works together instead of holding each other back.</span></p>
+    <a class="btn red wahl-link" href="#" target="_blank" rel="noopener" hidden><span class="wl-ic" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="#B23A3E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="17" width="24" height="11" rx="2.5"/><path d="M12 17h8"/><path d="M10 14V5.5a1.5 1.5 0 0 1 1.5-1.5h9A1.5 1.5 0 0 1 22 5.5V14"/><path d="m13 9 2.2 2.2L19.5 7"/></svg></span><span class="wl-t"><span class="de" lang="de">Hier wählen</span><span class="en" lang="en">Vote here</span></span></a>
+  </div>
+</header>
+
+<section id="warum">
+  <div class="wrap grid">
+    <div class="intro"><span class="badge t1"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="var(--ic)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="10" r="4"/><path d="M8 26c0-5 3.5-8 8-8s8 3 8 8"/><circle cx="5.5" cy="13.5" r="3" stroke="#B23A3E"/><circle cx="26.5" cy="13.5" r="3" stroke="#B23A3E"/><path d="M1 25c0-3.5 2-5.5 4.5-5.5M31 25c0-3.5-2-5.5-4.5-5.5" stroke="#B23A3E"/></svg></span><h2><span class="de" lang="de">Warum diese Liste?</span><span class="en" lang="en">Why this list?</span></h2></div>
+    <div>
+      <p style="margin-top:0"><span class="de" lang="de">Die Studierendenvertretung braucht wieder Stabilität, Vielfalt und inhaltliche Arbeit. Mit unserer Liste bringen wir engagierte Studierende aus verschiedenen Gruppen und Bündnissen zusammen, die sonst oft nebeneinander arbeiten.</span><span class="en" lang="en">The student representation needs stability, diversity and substantive work again. With our list, we bring together committed students from different groups and alliances who otherwise often work in parallel rather than together.</span></p>
+      <p><span class="de" lang="de"><strong>campus COLLECTIVE vereint stabile und engagierte Studis</strong> und setzt auf verlässliche Zusammenarbeit statt Einzelkämpfe. Wir geben Gruppen eine Stimme im StuRa, die allein keine eigene Liste aufstellen würden, und bringen Themen auf die Tagesordnung, die bisher zu kurz kommen.</span><span class="en" lang="en"><strong>campus COLLECTIVE unites solid and dedicated students</strong> and relies on dependable cooperation instead of going it alone. We give a voice in the Student Parliament (StuRa) to groups that would not run their own list on their own, and we put issues on the agenda that have so far been neglected.</span></p>
+      <p style="margin-bottom:0"><span class="de" lang="de">Den nächsten AStA wollen wir maßgeblich mitgestalten, inhaltlich und politisch, und ihn repolitisieren. Hochschulpolitik soll ein offener, fairer und für alle zugänglicher Raum für Austausch und Respekt sein, in dem Inhalte statt Personaldebatten im Mittelpunkt stehen.</span><span class="en" lang="en">We want to play a major role in shaping the next General Students’ Committee (AStA), in terms of both content and politics, and to repoliticize it. University politics should be an open, fair space for exchange and respect that is accessible to everyone, one in which substance rather than personnel debates takes center stage.</span></p>
+      <ul class="minilogos">
+        <li><img src="logos/studis-gegen-rechts.png" alt="Studis gegen Rechts Hannover" width="124" height="88" loading="lazy"></li>
+        <li><img src="logos/studis-gegen-krieg.png" alt="Studis gegen Krieg Hannover" width="124" height="88" loading="lazy"></li>
+        <li><img src="logos/students-for-future.svg" alt="Students for Future Hannover" width="124" height="88" loading="lazy"></li>
+        <li><img src="logos/elchkeller-kollektiv.svg" alt="Elchkeller" width="124" height="88" loading="lazy"></li>
+        <li><img src="logos/queerkeller-kollektiv.svg" alt="Queerkeller" width="124" height="88" loading="lazy"></li>
+        <li><img src="logos/internationale-liste.png" alt="Ehemalige / former Internationale Liste" width="124" height="88" loading="lazy"></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="studentisches">
+  <div class="wrap grid">
+    <div class="intro"><span class="badge t2"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="var(--ic)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 6 30 12.5 16 19 2 12.5z"/><path d="M8 16.5V22c0 2 3.6 4 8 4s8-2 8-4v-5.5"/><path d="M30 12.5V21" stroke="#B23A3E"/></svg></span><h2><span class="de" lang="de">Studentisches</span><span class="en" lang="en">Student matters</span></h2><p><span class="de" lang="de">Studieren muss bezahlbar und mitgestaltbar sein. Studieren darf keine Frage des Geldbeutels und der Lebensumstände sein.</span><span class="en" lang="en">Affordable, participatory studying. Studying must not be a question of one’s wallet or personal circumstances.</span></p></div>
+    <div>
+      <button class="openall" type="button">Alle aufklappen</button>
+      <details><summary><span class="de" lang="de">Senkung des Semesterbeitrags</span><span class="en" lang="en">Lower the semester fee</span></summary><p><span class="de" lang="de">Der Verwaltungskostenbeitrag muss abgeschafft werden! Wir lassen uns nicht abzocken, um Lücken im niedersächsischen Haushalt zu füllen. Wir wollen Studierende über die Unsinnigkeit des Verwaltungskostenbeitrags aufklären und gemeinsam mit der Landes-Asten-Konferenz in den Dialog gehen, um mit anderen Unis &amp; Hochschulen gemeinsam Druck auf die Landesregierung auszuüben.</span><span class="en" lang="en">The administrative fee must be abolished! We refuse to be fleeced in order to fill gaps in the Lower Saxony state budget. We want to inform students about how nonsensical the administrative fee is and enter into dialogue with the state conference of student committees (Landes-ASten-Konferenz, LAK) in order to put pressure on the state government together with other universities &amp; colleges.</span></p></details>
+      <details><summary><span class="de" lang="de">Keine Sonder-Studiengebühren für internationale Studierende</span><span class="en" lang="en">No special tuition fees for international students</span></summary><p><span class="de" lang="de">Studieren darf nicht vom Pass oder vom Geldbeutel abhängen. Die Entwicklung in Bayern zeigt, wie schnell es gehen kann: Die TU München hat Gebühren für Nicht-EU-Studierende eingeführt, die LMU erwägt den gleichen Schritt. Wir setzen uns im StuRa und in den Gremien dafür ein, dass das in Niedersachsen und an der LUH nicht passiert.</span><span class="en" lang="en">Studying must not depend on your passport or your wallet. Developments in Bavaria show how quickly this can happen: TU Munich has introduced fees for non-EU students, and LMU is considering the same step. In the StuRa and in the university committees, we are working to make sure this does not happen in Lower Saxony and at LUH.</span></p></details>
+      <details><summary><span class="de" lang="de">Senkung der Mensapreise</span><span class="en" lang="en">Lower canteen prices</span></summary><p><span class="de" lang="de">Die Mensapreise müssen gesenkt werden, damit gesundes und bezahlbares Essen für alle selbstverständlich ist. Wir setzen uns für ein größeres veganes Angebot ein, das nicht nur nachhaltig, sondern auch für alle erschwinglich ist.</span><span class="en" lang="en">Canteen prices must be lowered so that healthy, affordable food is a matter of course for everyone. We are working for a larger vegan selection that is not only sustainable but also affordable for everyone.</span></p></details>
+      <details><summary><span class="de" lang="de">Mehr studentischer Wohnraum</span><span class="en" lang="en">More student housing</span></summary><p><span class="de" lang="de">Der Wohnungsmarkt in Hannover ist angespannt. Wir fordern mehr bezahlbare Wohnheimplätze und üben gemeinsam mit dem Studierendenwerk Druck auf die Politik aus, endlich mehr Wohnraum zu schaffen. Besonders internationale Studierende sind betroffen: Ohne Kontakte oder Bürgschaft haben sie kaum Chancen auf dem freien Markt und sind auf Wohnheimplätze dringend angewiesen.</span><span class="en" lang="en">The housing market in Hannover is tight. We demand more affordable dormitory places and, together with the Studierendenwerk (student services organization), are putting pressure on politicians to finally create more housing. International students are especially affected: without contacts or a guarantor, they have hardly any chance on the open market and urgently depend on dormitory places.</span></p></details>
+      <details><summary><span class="de" lang="de">Bessere Kommunikation mit dem Studierendenwerk</span><span class="en" lang="en">Better communication with the Studierendenwerk</span></summary><p><span class="de" lang="de">Gerade bei der BAföG-Beratung und bei Fragen zu Wohnheimen fehlt es oft an verständlichen, verlässlichen Informationen. Wir fordern vom Studierendenwerk eine respektvolle und transparente Beratung.</span><span class="en" lang="en">Especially when it comes to BAföG (student financial aid) counseling and questions about dormitories, understandable, reliable information is often lacking. We demand respectful and transparent counseling from the Studierendenwerk.</span></p></details>
+      <details><summary><span class="de" lang="de">Mehr Mitsprache</span><span class="en" lang="en">More say</span></summary><p><span class="de" lang="de">Entscheidungen an der Uni betreffen uns alle. Wir Studierende wollen dort mitentscheiden, wo über unseren Alltag, unsere Studienbedingungen und unsere Zukunft bestimmt wird. Dafür wollen wir Hürden abbauen, die verhindern, dass wir Studis uns für eine bessere Lehre einsetzen. Außerdem wollen wir Partizipation und Mitentscheidung der Fakultätsräte und des Senats stärken und zugänglicher machen.</span><span class="en" lang="en">Decisions at the university affect all of us. We students want to have a say where decisions are made about our everyday lives, our study conditions and our future. To that end, we want to remove the hurdles that prevent us students from standing up for better teaching. In addition, we want to strengthen participation and co-determination in the faculty councils and the Senate and make them more accessible.</span></p></details>
+      <details><summary><span class="de" lang="de">Kostenlose Wasserspender in den Mensen und höhere Wasserhähne in allen Toiletten</span><span class="en" lang="en">Free water dispensers in the canteens and taller taps in all toilets</span></summary><p><span class="de" lang="de">Wir fordern kostenlose Wasserspender in den Mensen. In allen Uni-Gebäuden sollen die Wasserhähne in den Toiletten ausgetauscht werden, sodass Trinkflaschen darunter aufgefüllt werden können. Das ist Aufgabe der Uni, und wir fordern sie dazu auf.</span><span class="en" lang="en">We demand free water dispensers in the canteens. In all university buildings, the faucets in the restrooms should be replaced so that water bottles can be filled underneath them. That is the university’s responsibility, and we call on it to act.</span></p></details>
+      <details><summary><span class="de" lang="de">Abschaffung der Langzeitstudiengebühren</span><span class="en" lang="en">Abolish long-term study fees</span></summary><p><span class="de" lang="de">Wer länger studiert, tut das oft nicht aus Bequemlichkeit, sondern wegen Nebenjob, Care-Arbeit, psychischer Belastung oder chronischer Erkrankung. Wir üben Druck auf die Politik, diese Gebühren abzuschaffen!</span><span class="en" lang="en">Those who study for longer often do so not out of convenience but because of side jobs, care work, mental strain or chronic illness. We are putting pressure on politicians to abolish these fees!</span></p></details>
+    </div>
+  </div>
+</section>
+
+<section id="gewerkschaft">
+  <div class="wrap grid">
+    <div class="intro"><span class="badge t3"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="var(--ic)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="3.5" width="20" height="25" rx="3"/><path d="M11 10h10M11 15h10"/><path d="m11 22 3 3 6-6" stroke="#B23A3E"/></svg></span><h2><span class="de" lang="de">Gewerkschaftliches</span><span class="en" lang="en">Trade union matters</span></h2><p><span class="de" lang="de">Gute Arbeit auch für Studierende. Viele arbeiten neben dem Studium oder an der Uni selbst, oft unter prekären Bedingungen.</span><span class="en" lang="en">Good jobs for students, too. Many students work alongside their studies or at the university itself, often under precarious conditions.</span></p></div>
+    <div>
+      <button class="openall" type="button">Alle aufklappen</button>
+      <details><summary><span class="de" lang="de">Prekäre Arbeitsbedingungen an der Uni bekämpfen</span><span class="en" lang="en">Fight precarious working conditions at the university</span></summary><p><span class="de" lang="de">Befristete Verträge, schlechte Bezahlung und Unsicherheit prägen den Alltag vieler Beschäftigter, auch von studentischen Hilfskräften. Wir klären darüber auf, machen Missstände sichtbar und setzen uns gemeinsam mit den Beschäftigten für faire Arbeitsbedingungen ein.</span><span class="en" lang="en">Fixed-term contracts, poor pay and insecurity shape the everyday lives of many employees, including student assistants. We raise awareness, make grievances visible and work together with employees for fair working conditions.</span></p></details>
+      <details><summary><span class="de" lang="de">Die TVStud-Kampagne neu aufbauen</span><span class="en" lang="en">Rebuild the TVStud campaign</span></summary><p><span class="de" lang="de">Dafür wollen wir uns frühzeitig auf die nächste Tarifrunde vorbereiten. Nur mit einem Tarifvertrag gibt es verbindliche Standards, und nur wer früh mobilisiert, kann in den Verhandlungen wirklich Druck machen.</span><span class="en" lang="en">To do so, we want to prepare early for the next round of collective bargaining. Only a collective agreement provides binding standards, and only those who mobilize early can really apply pressure in the negotiations.</span></p></details>
+      <details><summary><span class="de" lang="de">Studierende gewerkschaftlich unterstützen</span><span class="en" lang="en">Support students in unions</span></summary><p><span class="de" lang="de">Hierfür wollen wir Räume für Organisierung und Vernetzung schaffen, und die „Kooperationsstelle Hochschulen und Gewerkschaften“ sowie „students@work“ stärken.</span><span class="en" lang="en">To this end, we want to create spaces for organizing and networking, and to strengthen the “Cooperation Office for Universities and Trade Unions” (Kooperationsstelle Hochschulen und Gewerkschaften) and “students@work”.</span></p></details>
+      <details><summary><span class="de" lang="de">Über Arbeitsrecht aufklären</span><span class="en" lang="en">Inform about labour law</span></summary><p><span class="de" lang="de">Denn insbesondere internationale Studierende, die das deutsche Arbeitsrecht und ihre eigenen Rechte oft nicht kennen, sind besonders verwundbar, weil sie auf ihren Job angewiesen sind und sich seltener wehren. Mit mehrsprachigen Informationen und Beratung wollen wir das ändern.</span><span class="en" lang="en">International students in particular, who often do not know German labor law and their own rights, are especially vulnerable because they depend on their jobs and are less likely to fight back. With multilingual information and counseling, we want to change that.</span></p></details>
+    </div>
+  </div>
+</section>
+
+<section id="frieden">
+  <div class="wrap grid">
+    <div class="intro"><span class="badge t1"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="var(--ic)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="12"/><path d="M16 4v24"/><path d="m16 16-8.5 8.5M16 16l8.5 8.5" stroke="#B23A3E"/></svg></span><h2><span class="de" lang="de">Anti-Militarisierung</span><span class="en" lang="en">Anti-militarization</span></h2><p><span class="de" lang="de">Eine Uni für Frieden und Wissenschaft. Unsere Forschung und Lehre sollen dem Frieden und der Gesellschaft dienen.</span><span class="en" lang="en">A university for peace and science. Our research and teaching should serve peace and society.</span></p></div>
+    <div>
+      <button class="openall" type="button">Alle aufklappen</button>
+      <details><summary><span class="de" lang="de">Eine Zivilklausel</span><span class="en" lang="en">A civil clause (Zivilklausel)</span></summary><p><span class="de" lang="de">Unsere Uni soll sich in Forschung und Lehre auf friedliche Zwecke verpflichten. Die LUH soll dem gesellschaftlichen Fortschritt dienen und nicht der Entwicklung von Waffen oder anderen militärischen Anwendungen.</span><span class="en" lang="en">Our university should commit itself in research and teaching to peaceful purposes only. Leibniz University Hannover (LUH) should serve social progress and not the development of weapons or other military applications.</span></p></details>
+      <details><summary><span class="de" lang="de">Mehr Transparenz</span><span class="en" lang="en">More transparency</span></summary><p><span class="de" lang="de">Wir fordern Informationen über Kooperationen &amp; Veranstaltungen der Hochschule mit der Bundeswehr, dem Verteidigungsministerium und der Rüstungsindustrie. Studierende, Beschäftigte und die Öffentlichkeit haben ein Recht darauf zu erfahren, in welchen Projekten Forschung und Lehre mit militärischen Interessen verknüpft sind und wie viel Geld dabei fließt.</span><span class="en" lang="en">We demand information about cooperation and events between the university and the Bundeswehr (German armed forces), the Ministry of Defense and the arms industry. Students, employees and the public have a right to know in which projects research and teaching are linked to military interests and how much money is involved.</span></p></details>
+      <details><summary><span class="de" lang="de">Keine Werbung für Bundeswehr und Rüstungsindustrie an der Universität</span><span class="en" lang="en">No advertising for the Bundeswehr and the arms industry at the university</span></summary><p><span class="de" lang="de">Die Uni soll ein Ort bleiben, an dem Studierende ohne Anwerbung durch Bundeswehr und Rüstungsindustrie lernen und forschen können.</span><span class="en" lang="en">The university should remain a place where students can learn and research without being recruited by the Bundeswehr and the arms industry.</span></p></details>
+    </div>
+  </div>
+</section>
+
+<section id="inklusion">
+  <div class="wrap grid">
+    <div class="intro"><span class="badge t2"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="var(--ic)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 27C6 20.5 3.5 15 3.5 10.8A6.6 6.6 0 0 1 16 8a6.6 6.6 0 0 1 12.5 2.8C28.5 15 26 20.5 16 27z" stroke="#B23A3E"/><path d="M9 11.5a3 3 0 0 1 3-2.5"/></svg></span><h2><span class="de" lang="de">Inklusion &amp; Diversität</span><span class="en" lang="en">Inclusion &amp; diversity</span></h2><p><span class="de" lang="de">Eine Uni für alle. Hochschulpolitik darf keine Sache für wenige Eingeweihte sein.</span><span class="en" lang="en">A university for everyone. University politics must not be a matter for a few insiders.</span></p></div>
+    <div>
+      <button class="openall" type="button">Alle aufklappen</button>
+      <details><summary><span class="de" lang="de">Politische und selbstbestimmte Freiräume schützen</span><span class="en" lang="en">Protect political and self-determined free spaces</span></summary><p><span class="de" lang="de">Damit kritische und emanzipatorische Arbeit an der Uni weiterhin ihren Platz hat.</span><span class="en" lang="en">So that critical and emancipatory work continues to have its place at the university.</span></p></details>
+      <details><summary><span class="de" lang="de">Prävention und Beratung bei sexualisierter, queer- und transfeindlicher und sexistischer Gewalt stärken</span><span class="en" lang="en">Strengthen prevention and counselling on sexualised, queer- and trans-hostile and sexist violence</span></summary><p><span class="de" lang="de">Die Uni muss ein sicherer Ort für alle sein, auch vor Lehrenden. Fälle, in denen Menschen mit Lehrauftrag öffentlich frauen- und queerfeindlich auftreten, zeigen: Betroffene müssen wissen, wohin sie sich wenden können. Mit klaren Informationen in Mensen, Toiletten und Gebäuden, in Erstsemester-Infos und online sollen die vorhandenen Beratungs- und Meldestellen sichtbar und leicht erreichbar gemacht werden. Außerdem fordern wir von der Uni verständliche Verfahren, die Betroffene ernst nehmen und schützen, und klare Regeln für alle Lehrenden, auch für Honorarprofessuren und Lehrbeauftragte.</span><span class="en" lang="en">The university must be a safe place for everyone, including where instructors are concerned. Cases in which people with teaching assignments publicly express misogynist and anti-queer views show that those affected must know where to turn. With clear information in canteens, restrooms and buildings, in first-year student materials and online, the existing counseling and reporting offices are to be made visible and easy to reach. In addition, we demand that the university provide understandable procedures that take those affected seriously and protect them, and clear rules for all instructors, including honorary professors and contract lecturers.</span></p></details>
+      <details><summary><span class="de" lang="de">Namensfreiheit in der Hochschulpolitik</span><span class="en" lang="en">Freedom to choose your name in university politics</span></summary><p><span class="de" lang="de">Wir wollen in der Hochschulpolitik die Möglichkeit schaffen, den eigenen Namen (chosen name) zu verwenden und den Deadname (noch standesamtlich eingetragen) abzulegen, etwa in Gremien, auf Wahllisten, in Protokollen und bei Veröffentlichungen. So schaffen wir eine Hochschulpolitik, in der sich alle respektiert und sicher fühlen.</span><span class="en" lang="en">We want to create the possibility in university politics to use one’s own name (chosen name) and to set aside the deadname (still legally registered), for example in committees, on ballot lists, in minutes and in publications. In this way, we create a university politics in which everyone feels respected and safe.</span></p></details>
+      <details><summary><span class="de" lang="de">Hochschulpolitik zugänglicher machen</span><span class="en" lang="en">Make university politics more accessible</span></summary><p><span class="de" lang="de">Wir wollen Hochschulpolitik für alle Studierenden zugänglicher machen, insbesondere für internationale Studierende. Dafür bieten wir verständliche Informationen, mehrsprachige Angebote und niedrigschwellige Einstiege in die Gremienarbeit. Wir wollen sichtbarer werden und mehr Werbung für unsere Arbeit und die Möglichkeiten zur Beteiligung machen, zum Beispiel über Social Media, Aushänge und Infostände auf dem Campus. Außerdem setzen wir auf eine offene, einfache und einladende Kommunikation: Wer neu ist, soll sich ohne Vorwissen und ohne Hemmschwelle einbringen können, und Fragen sind jederzeit willkommen.</span><span class="en" lang="en">We want to make university politics more accessible to all students, especially international students. To this end, we offer understandable information, multilingual offerings and low-threshold entry points into committee work. We want to become more visible and do more promotion for our work and for the opportunities to get involved, for example via social media, notices and information stands on campus. We also rely on open, simple and welcoming communication: newcomers should be able to get involved without prior knowledge and without hesitation, and questions are welcome at any time.</span></p></details>
+      <details><summary><span class="de" lang="de">Studentische Gruppen unterstützen</span><span class="en" lang="en">Support student groups</span></summary><p><span class="de" lang="de">Zum Beispiel SV-Latam, ISL und viele weitere.</span><span class="en" lang="en">For example SV-Latam, ISL and many others.</span></p></details>
+      <details><summary><span class="de" lang="de">Die AusländerInnenKommission stärken</span><span class="en" lang="en">Strengthen the AusländerInnenKommission (commission for international students)</span></summary><p><span class="de" lang="de">Wir unterstützen sie personell, finanziell und politisch.</span><span class="en" lang="en">We support it with staff, funding and political backing.</span></p></details>
+    </div>
+  </div>
+</section>
+
+<section id="hopo">
+  <div class="wrap grid">
+    <div class="intro"><span class="badge t3"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="var(--ic)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h15a2.5 2.5 0 0 1 2.5 2.5v7A2.5 2.5 0 0 1 19 18h-8l-5 4v-4H4a2.5 2.5 0 0 1-2.5-2.5v-7A2.5 2.5 0 0 1 4 6z"/><path d="M25 12h2a2.5 2.5 0 0 1 2.5 2.5v6A2.5 2.5 0 0 1 27 23h-1v4l-4.5-4H14" stroke="#B23A3E"/></svg></span><h2><span class="de" lang="de">Hochschulpolitik</span><span class="en" lang="en">University politics</span></h2><p><span class="de" lang="de">Zusammenarbeit statt Spaltung. Hochschulpolitik lebt vom Austausch und davon, dass Menschen sich gegenseitig ernst nehmen.</span><span class="en" lang="en">Cooperation instead of division. University politics thrives on exchange and on people taking each other seriously.</span></p></div>
+    <div>
+      <button class="openall" type="button">Alle aufklappen</button>
+      <details><summary><span class="de" lang="de">Einen Ort für Austausch und Respekt schaffen</span><span class="en" lang="en">Create a place for exchange and respect</span></summary><p><span class="de" lang="de">Wir reaktivieren das HoPo-Café als offenen Treffpunkt für alle, die sich engagieren oder einfach mal quatschen wollen.</span><span class="en" lang="en">We are reactivating the HoPo Café (university politics café) as an open meeting place for everyone who is involved or just wants to chat.</span></p></details>
+      <details><summary><span class="de" lang="de">Vertrauensvoll zusammenarbeiten und die Debattenkultur stärken</span><span class="en" lang="en">Work together with trust and strengthen debate culture</span></summary><p><span class="de" lang="de">Wir wollen das Misstrauen zwischen AStA und StuRa überwinden. Statt Lagerdenken und Blockaden setzen wir auf respektvolles Miteinander, regelmäßigen Austausch zwischen den Gruppen und offene Kommunikation, damit die Interessen der Studierenden im Mittelpunkt stehen.</span><span class="en" lang="en">We want to overcome the mistrust between the AStA and the StuRa. Instead of factionalism and blockades, we rely on respectful cooperation, regular exchange between the groups and open communication, so that the interests of students are at the center.</span></p></details>
+      <details><summary><span class="de" lang="de">Langlebige und stabile Strukturen schaffen, die bleiben</span><span class="en" lang="en">Create lasting, stable structures that stay</span></summary><p><span class="de" lang="de">Wissen und Arbeit dürfen nicht verloren gehen, wenn einzelne Personen gehen. Wir schaffen feste, dauerhafte Strukturen, die länger als zwei Jahre tragen und sich nicht an Einzelpersonen orientieren.</span><span class="en" lang="en">Knowledge and work must not be lost when individuals leave. We are creating fixed, lasting structures that will carry on for longer than two years and are not built around individuals.</span></p></details>
+      <details><summary><span class="de" lang="de">Die Vernetzung über Hannover hinaus stärken</span><span class="en" lang="en">Strengthen networking beyond Hannover</span></summary><p><span class="de" lang="de">Wir wollen die Zusammenarbeit mit anderen Hochschulen, der Landes-ASten-Konferenz (LAK) und dem freien zusammenschluss von student*innenschaften (fzs) stärken und ausbauen.</span><span class="en" lang="en">We want to strengthen and expand cooperation with other universities, the LAK and the free association of student bodies (freier zusammenschluss von student*innenschaften, fzs).</span></p></details>
+      <details><summary><span class="de" lang="de">Die hochschulpolitische Arbeit sichtbarer machen</span><span class="en" lang="en">Make our university-political work more visible</span></summary><p><span class="de" lang="de">AStA und Hochschulpolitik müssen öffentlichkeitswirksamer arbeiten und ihre Reichweite und ihr Gewicht politisch nutzen.</span><span class="en" lang="en">The AStA and university politics must work in a more publicly effective way and use their reach and political weight.</span></p></details>
+    </div>
+  </div>
+</section>
+
+<section id="vollversammlung" class="promise" style="padding:0">
+  <div class="wrap">
+    <span class="badge t2"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="var(--ic)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12v8h4l12 6V6L9 12z"/><path d="M9 20l1.5 7" /><path d="M25 12a5.5 5.5 0 0 1 0 8M28 8.5a10 10 0 0 1 0 15" stroke="#B23A3E"/></svg></span>
+    <h2><span class="de" lang="de">Unser klares Versprechen: Eine Studentische Vollversammlung!</span><span class="en" lang="en">Our clear promise: a student general assembly!</span></h2>
+    <p><span class="de" lang="de">Wir werden eine <strong>Studentische Vollversammlung einberufen</strong> – ein Ort, an dem alle Studierenden gemeinsam diskutieren und entscheiden, wohin sich die Universität und die Studierendenschaft entwickeln sollen.</span><span class="en" lang="en">We will <strong>convene a student general assembly</strong> – a place where all students discuss and decide together where the university and the student body should be heading.</span></p>
+    <a class="btn red wahl-link" href="#" target="_blank" rel="noopener" hidden><span class="wl-ic" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="#B23A3E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="17" width="24" height="11" rx="2.5"/><path d="M12 17h8"/><path d="M10 14V5.5a1.5 1.5 0 0 1 1.5-1.5h9A1.5 1.5 0 0 1 22 5.5V14"/><path d="m13 9 2.2 2.2L19.5 7"/></svg></span><span class="wl-t"><span class="de" lang="de">Hier wählen</span><span class="en" lang="en">Vote here</span></span></a>
+  </div>
+</section>
+
+<section class="supporters" id="unterstuetzt">
+  <div class="wrap">
+    <h2><span class="de" lang="de">Unterstützt von</span><span class="en" lang="en">Supported by</span></h2>
+    <ul>
+      <li><img src="logos/elchkeller-kollektiv.svg" alt="" width="260" height="185" loading="lazy" onerror="this.remove()"><span>Elchkeller</span></li>
+      <li><img src="logos/queerkeller-kollektiv.svg" alt="" width="260" height="185" loading="lazy" onerror="this.remove()"><span>Queerkeller</span></li>
+      <li><img src="logos/studis-gegen-rechts.png" alt="" width="260" height="185" loading="lazy" onerror="this.remove()"><span>Studis gegen Rechts Hannover</span></li>
+      <li><img src="logos/studis-gegen-krieg.png" alt="" width="260" height="185" loading="lazy" onerror="this.remove()"><span>Studis gegen Krieg Hannover</span></li>
+      <li><img src="logos/students-for-future.svg" alt="" width="260" height="185" loading="lazy" onerror="this.remove()"><span>Students for Future Hannover</span></li>
+      <li><img src="logos/internationale-liste.png" alt="" width="260" height="185" loading="lazy" onerror="this.remove()"><span>Ehemalige / former „Internationale Liste“</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="vote" style="border-top:2px solid var(--ink)">
+  <div class="wrap">
+    <div class="listbadge big"><span class="de" lang="de">Liste 7</span><span class="en" lang="en">List 7</span></div>
+    <h2><span class="de" lang="de">Deine Stimme zählt!</span><span class="en" lang="en">Your vote counts!</span></h2>
+    <p><span class="de" lang="de">Gemeinsam sind wir stärker. Wähle Liste 7: campus COLLECTIVE für eine solidarische, offene und demokratische Uni!</span><span class="en" lang="en">Together we are stronger. Vote List 7: campus COLLECTIVE for a university that is in solidarity, open and democratic!</span></p>
+    <div class="cta">
+      <a class="btn red wahl-link" href="#" target="_blank" rel="noopener" hidden><span class="wl-ic" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="#B23A3E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="17" width="24" height="11" rx="2.5"/><path d="M12 17h8"/><path d="M10 14V5.5a1.5 1.5 0 0 1 1.5-1.5h9A1.5 1.5 0 0 1 22 5.5V14"/><path d="m13 9 2.2 2.2L19.5 7"/></svg></span><span class="wl-t"><span class="de" lang="de">Hier wählen</span><span class="en" lang="en">Vote here</span></span></a>
+      <a class="btn insta" href="https://www.instagram.com/campus.collective.luh/" target="_blank" rel="noopener" aria-label="Instagram @campus.collective.luh"><svg class="ig" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></svg>@campus.collective.luh</a>
+    </div>
+    <!-- TODO: Wahltermin und Wahllokale eintragen, am besten mit Link zur offiziellen Wahlseite -->
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span><span class="de" lang="de">© campus COLLECTIVE – Liste 7 zur 23. StuRa-Wahl an der LUH</span><span class="en" lang="en">© campus COLLECTIVE – List 7 for the 23rd StuRa election at LUH</span></span>
+    <a class="foot-ig" href="https://www.instagram.com/campus.collective.luh/" target="_blank" rel="noopener"><svg class="ig" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></svg>@campus.collective.luh</a>
+    <!-- TODO: Kontakt-E-Mail -->
+    <a href="impressum.html"><span class="de" lang="de">Impressum</span><span class="en" lang="en">Legal notice (Impressum)</span></a>
+  </div>
+</footer>
+
+<script>
+// ####################################################################
+// ##                                                                ##
+// ##   >>> HIER SPÄTER DEN LINK ZUR WAHL-WEBSITE EINTRAGEN <<<      ##
+// ##                                                                ##
+// ##   Einfach zwischen die Anführungszeichen einfügen, z. B.:      ##
+// ##   var WAHL_LINK = "https://www.example.de/wahl";               ##
+// ##                                                                ##
+// ##   Der Link wird automatisch bei ALLEN "Hier wählen"-Buttons    ##
+// ##   eingesetzt (Navigationsleiste, Kopfbereich, Versprechen      ##
+// ##   Vollversammlung, Abschluss "Deine Stimme zählt!").           ##
+// ##   Solange das Feld leer ist, sind diese Buttons unsichtbar.    ##
+// ##   Weitere Buttons: <a class="btn red wahl-link" hidden>        ##
+// ##                                                                ##
+// ####################################################################
+var WAHL_LINK = "https://wahl.uni-hannover.de";
+// ####################################################################
+(function(){
+  if(/^https?:\/\//i.test(WAHL_LINK)){
+    document.querySelectorAll(".wahl-link").forEach(function(a){a.href=WAHL_LINK;a.hidden=false});
+  }
+})();
+(function(){
+  var mb=document.getElementById("menubtn"), mp=document.getElementById("menu");
+  function closeM(){mp.hidden=true;mb.setAttribute("aria-expanded","false")}
+  mb.addEventListener("click",function(e){e.stopPropagation();var open=mp.hidden;mp.hidden=!open;mb.setAttribute("aria-expanded",String(open))});
+  mp.addEventListener("click",function(e){if(e.target.closest("a"))closeM()});
+  document.addEventListener("click",function(e){if(!mp.contains(e.target))closeM()});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!mp.hidden){closeM();mb.focus()}});
+})();
+(function(){
+  var meta=document.querySelector('meta[name="description"]');
+  var T={
+    de:{t:document.title,d:meta.content,b:["Alle aufklappen","Alle zuklappen"],sw:"EN",a:"Switch to English"},
+    en:{t:"campus COLLECTIVE (List 7) – Manifesto for the 23rd StuRa election at LUH",d:"The manifesto of List 7, campus COLLECTIVE, for the 23rd StuRa election at Leibniz University Hannover: affordable, democratic, open and in solidarity.",b:["Expand all","Collapse all"],sw:"DE",a:"Auf Deutsch anzeigen"}
+  };
+  var root=document.documentElement, btn=document.getElementById("lang");
+  var groups=document.querySelectorAll(".openall");
+  function labels(){
+    var L=T[root.lang];
+    groups.forEach(function(b){
+      var ds=b.parentElement.querySelectorAll("details");
+      var all=Array.prototype.every.call(ds,function(d){return d.open});
+      b.textContent=all?L.b[1]:L.b[0];
+    });
+  }
+  function apply(){
+    var L=T[root.lang];
+    document.title=L.t; meta.content=L.d;
+    btn.setAttribute("aria-label",L.a); btn.title=L.a;
+    labels();
+  }
+  btn.addEventListener("click",function(){
+    root.lang=root.lang==="de"?"en":"de";
+    try{localStorage.setItem("cc-lang",root.lang)}catch(e){}
+    apply();
+  });
+  groups.forEach(function(b){
+    b.addEventListener("click",function(){
+      var ds=b.parentElement.querySelectorAll("details");
+      var all=Array.prototype.every.call(ds,function(d){return d.open});
+      ds.forEach(function(d){d.open=!all});
+      labels();
+    });
+  });
+  document.querySelectorAll("details").forEach(function(d){d.addEventListener("toggle",labels)});
+  apply();
+})();
+</script>
+</body>
+</html>

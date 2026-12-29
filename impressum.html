@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+(function(){var l;try{l=localStorage.getItem("cc-lang")}catch(e){}
+if(l!=="de"&&l!=="en"){l=/^de/i.test(navigator.language||"de")?"de":"en"}
+document.documentElement.lang=l})();
+</script>
+<title>Impressum – campus COLLECTIVE (Liste 7)</title>
+<meta name="description" content="Impressum und Datenschutz von campus COLLECTIVE (Liste 7) zur 23. StuRa-Wahl an der LUH.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@500;700;800&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FEFEFD; --ink:#264653; --muted:#4F6670; --line:#E3DCCB;
+  --yellow:#F2EDE0; --pink:#B23A3E; --blue:#264653; --card:#FFFFFF; --sand:#F2EDE0; --accent:#B23A3E;
+  --head:"League Spartan","Helvetica Neue",Arial,sans-serif;
+  --body:"Montserrat","Segoe UI",Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#13242B;--ink:#F2EDE0;--muted:#B5C3C8;--line:#2F4650;--card:#1B323B;--blue:#3E6B7D;--yellow:#F2EDE0;--accent:#E0777B}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.7 var(--body)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+/* Navigation */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--ink)}
+nav .wrap{position:relative;display:flex;gap:8px 12px;align-items:center;min-height:78px}
+nav .logo{display:flex}
+nav .logo img{height:56px;width:auto;display:block}
+nav a{text-decoration:none;font-weight:600;font-size:.95rem;padding:6px 0}
+nav a:hover{text-decoration:underline;text-decoration-thickness:3px;text-decoration-color:var(--accent)}
+
+.navvote{background:#B23A3E;color:#fff;font:800 1.1rem var(--head);padding:10px 20px;border-radius:8px;white-space:nowrap}
+nav a.navvote:hover{background:var(--ink);color:var(--bg);text-decoration:none}
+.menubtn{display:flex;align-items:center;gap:10px;background:none;border:2px solid var(--ink);color:var(--ink);font:800 1.15rem var(--head);padding:9px 18px;border-radius:8px;cursor:pointer}
+.menubtn:hover,.menubtn[aria-expanded="true"]{background:var(--ink);color:var(--bg)}
+.menubtn i{display:block;width:20px;height:2px;background:currentColor;box-shadow:0 5px 0 currentColor,0 -5px 0 currentColor}
+.navig-t{padding-top:.18em}
+.navig{display:flex;align-items:center;gap:10px;border:2px solid var(--ink);border-radius:8px;padding:0 18px;font:800 1.15rem var(--head);color:var(--ink)}
+.navig,.menubtn,#lang,.navvote{box-sizing:border-box;height:50px}
+.navvote{display:flex;align-items:center}
+#lang span{display:flex;align-items:center}
+nav a.navig:hover{background:var(--ink);color:var(--bg);text-decoration:none}
+@media (max-width:1000px){.navig-t{display:none}.navig{padding:0 14px}}
+.menu{position:absolute;top:calc(100% + 2px);right:20px;z-index:10;min-width:320px;max-width:calc(100vw - 40px);background:var(--bg);border:2px solid var(--ink);border-radius:12px;box-shadow:6px 6px 0 var(--accent);padding:8px;overflow:hidden}
+.menu[hidden]{display:none}
+.menu a{position:relative;display:block;padding:12px 16px 12px 40px;font:600 1rem/1.3 var(--body);border-radius:8px}
+.menu a::before{content:"";position:absolute;left:15px;top:50%;width:10px;height:10px;margin-top:-5px;border-radius:50%;background:var(--accent);transition:transform .15s}
+.menu a:hover,.menu a:focus-visible{background:var(--sand);color:#264653;text-decoration:none}
+.menu a:hover::before{transform:scale(1.35)}
+.menu a+a{margin-top:2px}
+@media (prefers-reduced-motion:reduce){.menu a::before{transition:none}}
+#lang{display:flex;border:2px solid var(--ink);border-radius:10px;overflow:hidden;background:none;padding:0;cursor:pointer;font:800 1.15rem var(--head);color:var(--ink)}
+#lang span{padding:11px 15px 7px;line-height:1.2}
+html[lang="de"] #lang .l-de,html[lang="en"] #lang .l-en{background:#B23A3E;color:#fff}
+#lang:hover{box-shadow:0 0 0 3px var(--line)}
+@media (max-width:560px){.navbadge{display:none}nav .logo{margin-right:auto}nav .logo img{height:46px}.navig,.menubtn,#lang,.navvote{height:44px}.menubtn,#lang{font-size:1rem}.menubtn{padding:7px 12px}#lang span{padding:7px 11px}nav .wrap{min-height:66px}}
+
+/* Hero */
+.hero{padding:56px 0 40px}
+.hero-row{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;margin:0 0 24px}
+.hero-logo{display:block;width:min(420px,100%);height:auto;height:auto;margin:0 0 24px}
+.listbadge{display:inline-block;background:#B23A3E;color:#fff;font:800 clamp(1.8rem,6vw,3rem)/.95 var(--head);letter-spacing:-.02em;padding:.2em .5em .1em;border-radius:12px}
+.listbadge.big{font-size:clamp(2.4rem,9vw,4.5rem);margin:0 0 18px}
+.navbadge{margin-right:auto;white-space:nowrap;background:#B23A3E;color:#fff;font:800 1.2rem var(--head);padding:6px 16px;border-radius:8px}
+.hero p.kicker{font-weight:600;color:var(--muted);margin:0 0 18px}
+.stripes{display:flex;flex-direction:column;gap:8px;margin:0 0 28px}
+.stripes>span{font:800 clamp(2.4rem,9vw,5.6rem)/.9 var(--head);letter-spacing:-.03em;padding:.1em .25em .06em;width:fit-content}
+.stripes>span:nth-child(1){background:#F2EDE0;color:#264653;box-shadow:inset 0 0 0 2px #264653}
+.stripes>span:nth-child(2){background:#B23A3E;color:#fff;margin-left:clamp(12px,5vw,64px)}
+.stripes>span:nth-child(3){background:#264653;color:#fff;margin-left:clamp(24px,10vw,128px)}
+@media (prefers-color-scheme:dark){.stripes>span:nth-child(3){background:#3E6B7D}}
+.hero h1{font:500 clamp(1.2rem,2.6vw,1.6rem)/1.15 var(--head);margin:0 0 14px;max-width:40ch}
+.hero p.lead{max-width:62ch;color:var(--muted);margin:0 0 24px}
+.btn{display:inline-block;background:var(--ink);color:var(--bg);font-weight:600;padding:12px 22px;text-decoration:none;border-radius:6px}
+.btn:hover{background:#B23A3E;color:#fff}
+.btn.red{background:#B23A3E;color:#fff;margin-left:10px}
+.btn.red:hover{background:var(--ink);color:var(--bg)}
+.vote .btn.red,.hero .btn.red,.promise .btn.red{margin-left:0}
+.promise .btn.red{margin-top:26px}
+.wahl-link[hidden]{display:none}
+
+/* Abschnitte */
+section{padding:44px 0;border-top:2px solid var(--ink)}
+.grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:32px}
+@media (max-width:760px){.grid{grid-template-columns:1fr;gap:16px}}
+.intro{position:sticky;top:98px;align-self:start}
+@media (max-width:760px){.intro{position:static}}
+h2{font:800 clamp(1.7rem,4vw,2.4rem)/1 var(--head);letter-spacing:-.02em;margin:0 0 10px}
+.intro p{margin:0;color:var(--muted)}
+.tag{display:inline-block;width:44px;height:10px;margin-bottom:14px}
+.t1,.t2,.t3{background:#B23A3E}
+
+details{background:var(--card);border:2px solid var(--ink);border-radius:8px;margin:0 0 12px}
+summary{cursor:pointer;list-style:none;padding:14px 18px;font:800 1.08rem/1.15 var(--head);display:flex;gap:12px;justify-content:space-between;align-items:baseline}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.4rem;line-height:1}
+details[open] summary::after{content:"–"}
+details[open] summary{border-bottom:2px solid var(--line)}
+details p{margin:0;padding:14px 18px 18px;max-width:64ch}
+.openall{background:none;border:0;color:var(--muted);font:600 .95rem var(--body);text-decoration:underline;cursor:pointer;padding:0;margin:0 0 14px}
+
+/* Versprechen */
+.promise{background:#F2EDE0;color:#264653;border-top:2px solid #B23A3E;border-bottom:2px solid #B23A3E}
+.promise .wrap{padding-top:56px;padding-bottom:56px}
+.promise h2{font-size:clamp(2rem,6vw,3.6rem)}
+.promise p{max-width:56ch;font-size:1.2rem;margin:0}
+
+.supporters ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px clamp(12px,3vw,40px);list-style:none;padding:0;margin:0}
+.supporters li{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:12px;text-align:center;min-width:0}
+.supporters li img{display:block;width:100%;max-width:none;height:auto;aspect-ratio:180/128;object-fit:contain;background:#F2EDE0;border-radius:14px;padding:clamp(8px,2vw,20px)}
+.supporters li>span{font:800 clamp(.8rem,2.2vw,1.3rem)/1.1 var(--head);letter-spacing:-.01em;overflow-wrap:anywhere}
+.minilogos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px clamp(10px,2.5vw,24px);list-style:none;padding:0;margin:30px 0 0}
+.minilogos img{display:block;width:100%;height:auto;aspect-ratio:124/88;object-fit:contain;background:#F2EDE0;border-radius:10px;padding:clamp(4px,1.2vw,10px)}
+
+.vote{text-align:center;padding:56px 0}
+.cta{display:flex;flex-wrap:wrap;gap:12px 14px;justify-content:center}
+.btn.insta{display:inline-flex;align-items:center;gap:10px;margin-left:0}
+.foot-ig{display:inline-flex;align-items:center;gap:8px;margin-right:auto}
+.foot-ig:hover{color:var(--ink)}
+.ig{flex:none}
+.vote h2{font-size:clamp(2rem,6vw,3.4rem)}
+.vote p{max-width:44ch;margin:0 auto 20px;color:var(--muted)}
+
+footer{border-top:2px solid var(--ink);padding:24px 0 40px;font-size:.95rem;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+html[lang="de"] .en,html[lang="en"] .de{display:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.legal{padding:48px 0 72px;max-width:780px}
+.legal h1{font:800 clamp(2rem,6vw,3.2rem)/1 var(--head);letter-spacing:-.02em;margin:0 0 28px}
+.legal h2{font:800 1.4rem/1.1 var(--head);margin:36px 0 10px}
+.legal p,.legal address{margin:0 0 12px;font-style:normal;line-height:1.6}
+.legal a{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+mark.todo{background:#F2EDE0;color:#B23A3E;font-weight:700;padding:1px 6px;border-radius:4px}
+.back{display:inline-block;margin-bottom:24px;font-weight:700}
+</style>
+</head>
+<body>
+<nav aria-label="Hauptnavigation">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="campus COLLECTIVE – Startseite"><img src="logo.png" alt="campus COLLECTIVE" width="87" height="40"></a>
+    <span style="margin-right:auto"></span>
+    <a class="navig" href="index.html"><span class="navig-t"><span class="de" lang="de">← Zur Startseite</span><span class="en" lang="en">← Back to home</span></span></a>
+    <button id="lang" type="button"><span class="l-de">DE</span><span class="l-en">EN</span></button>
+  </div>
+</nav>
+<main class="wrap legal">
+  <h1><span class="de" lang="de">Impressum</span><span class="en" lang="en">Legal notice (Impressum)</span></h1>
+
+  <h2><span class="de" lang="de">Angaben gemäß § 5 DDG</span><span class="en" lang="en">Information pursuant to § 5 DDG</span></h2>
+  <address>campus COLLECTIVE – <span class="de" lang="de">Liste 7 zur 23. StuRa-Wahl an der Leibniz Universität Hannover</span><span class="en" lang="en">List 7 for the 23rd StuRa election at Leibniz University Hannover</span></address>
+
+  <h2><span class="de" lang="de">Kontakt</span><span class="en" lang="en">Contact</span></h2>
+  <p>Instagram: <a href="https://www.instagram.com/campus.collective.luh/" target="_blank" rel="noopener">@campus.collective.luh</a></p>
+
+  <h2><span class="de" lang="de">Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</span><span class="en" lang="en">Responsible for content pursuant to § 18 (2) MStV</span></h2>
+  <p>campus COLLECTIVE (<span class="de" lang="de">Liste 7, Kontakt siehe oben</span><span class="en" lang="en">List 7, contact see above</span>)</p>
+
+  <h2><span class="de" lang="de">Hinweis zum Charakter dieser Seite</span><span class="en" lang="en">Note on the nature of this website</span></h2>
+  <p><span class="de" lang="de">Diese Website ist Wahlwerbung der Liste campus COLLECTIVE zur Wahl des Studierendenrats (StuRa) der Leibniz Universität Hannover. Sie ist kein offizielles Angebot der Leibniz Universität Hannover oder der Studierendenschaft. Offizielle Informationen zu Wahlzeiten, Wahllokalen und Wahlverfahren finden sich ausschließlich bei den zuständigen Stellen der Studierendenschaft.</span><span class="en" lang="en">This website is election campaign material of the list campus COLLECTIVE for the election of the student council (StuRa) of Leibniz University Hannover. It is not an official publication of Leibniz University Hannover or of the student body. Official information on voting dates, polling stations and procedures is provided exclusively by the responsible bodies of the student body.</span></p>
+
+  <h2><span class="de" lang="de">Haftung für Inhalte</span><span class="en" lang="en">Liability for content</span></h2>
+  <p><span class="de" lang="de">Wir erstellen die Inhalte dieser Seite mit größtmöglicher Sorgfalt. Für die Richtigkeit, Vollständigkeit und Aktualität übernehmen wir jedoch keine Gewähr. Bei Bekanntwerden von Rechtsverletzungen entfernen wir entsprechende Inhalte umgehend.</span><span class="en" lang="en">We create the content of this site with the greatest possible care. However, we cannot guarantee that it is correct, complete or up to date. If we become aware of any legal infringements, we will remove the relevant content immediately.</span></p>
+
+  <h2><span class="de" lang="de">Haftung für Links</span><span class="en" lang="en">Liability for links</span></h2>
+  <p><span class="de" lang="de">Diese Seite enthält Links zu externen Websites Dritter (z. B. Instagram, Wahlseite), auf deren Inhalte wir keinen Einfluss haben. Für diese fremden Inhalte ist stets der jeweilige Anbieter verantwortlich. Zum Zeitpunkt der Verlinkung waren keine Rechtsverstöße erkennbar.</span><span class="en" lang="en">This site contains links to external third-party websites (e.g. Instagram, the voting site) over whose content we have no control. The respective provider is always responsible for such external content. No legal violations were apparent at the time of linking.</span></p>
+
+  <h2><span class="de" lang="de">Urheberrecht und Logos</span><span class="en" lang="en">Copyright and logos</span></h2>
+  <p><span class="de" lang="de">Die Inhalte dieser Seite unterliegen dem deutschen Urheberrecht. Die dargestellten Logos der unterstützenden und beteiligten Gruppen (Elchkeller, Queerkeller, Studis gegen Rechts Hannover, Studis gegen Krieg Hannover, Students for Future, ehemalige „Internationale Liste“) sind Eigentum der jeweiligen Gruppen und werden mit deren Einverständnis verwendet.</span><span class="en" lang="en">The content of this site is subject to German copyright law. The logos of the supporting and participating groups shown here (Elchkeller, Queerkeller, Studis gegen Rechts Hannover, Studis gegen Krieg Hannover, Students for Future, former “Internationale Liste”) belong to the respective groups and are used with their consent.</span></p>
+
+  <h2><span class="de" lang="de">Datenschutz</span><span class="en" lang="en">Privacy</span></h2>
+  <p><span class="de" lang="de"><strong>Verantwortlicher</strong> im Sinne der DSGVO ist campus COLLECTIVE (Liste 7) (Kontakt siehe oben).</span><span class="en" lang="en">The <strong>controller</strong> within the meaning of the GDPR is campus COLLECTIVE (List 7) (contact see above).</span></p>
+  <p><span class="de" lang="de"><strong>Keine Cookies, kein Tracking.</strong> Diese Website setzt keine Cookies und verwendet keine Analyse- oder Werbedienste. Deine Sprachauswahl (DE/EN) speichert dein Browser lokal auf deinem Gerät; sie wird nicht an uns übertragen.</span><span class="en" lang="en"><strong>No cookies, no tracking.</strong> This website does not set cookies and uses no analytics or advertising services. Your language choice (DE/EN) is stored locally by your browser on your device; it is not transmitted to us.</span></p>
+  <p><span class="de" lang="de"><strong>Hosting und Server-Logfiles.</strong> Beim Aufruf der Seite verarbeitet der Hosting-Anbieter technisch notwendige Daten (u. a. IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Browsertyp), um die Seite auszuliefern und die Sicherheit zu gewährleisten (Art. 6 Abs. 1 lit. f DSGVO). Hosting-Anbieter: GitHub Pages, GitHub Inc. (Microsoft), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Dabei kann eine Übermittlung von Daten in die USA stattfinden. Näheres in der <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">Datenschutzerklärung von GitHub</a>.</span><span class="en" lang="en"><strong>Hosting and server log files.</strong> When you visit the site, the hosting provider processes technically necessary data (including IP address, date and time, requested page, browser type) in order to deliver the page and ensure security (Art. 6 (1) (f) GDPR). Hosting provider: GitHub Pages, GitHub Inc. (Microsoft), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Data may be transferred to the USA in this process. For details see <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub’s privacy statement</a>.</span></p>
+  <p><span class="de" lang="de"><strong>Schriftarten.</strong> Zur einheitlichen Darstellung werden Schriftarten von Google Fonts geladen. Dabei wird deine IP-Adresse an Server von Google übertragen.</span><span class="en" lang="en"><strong>Fonts.</strong> For a consistent appearance, fonts are loaded from Google Fonts. In the process, your IP address is transmitted to Google servers.</span></p>
+  <p><span class="de" lang="de"><strong>Externe Links.</strong> Beim Klick auf Links, z. B. zu Instagram, gelten die Datenschutzbestimmungen des jeweiligen Anbieters.</span><span class="en" lang="en"><strong>External links.</strong> When you click on links, e.g. to Instagram, the privacy policy of the respective provider applies.</span></p>
+  <p><span class="de" lang="de"><strong>Deine Rechte.</strong> Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch (Art. 15–21 DSGVO) sowie das Recht auf Beschwerde bei einer Datenschutzaufsichtsbehörde, z. B. der Landesbeauftragten für den Datenschutz Niedersachsen, Prinzenstraße 5, 30159 Hannover.</span><span class="en" lang="en"><strong>Your rights.</strong> You have the right of access, rectification, erasure, restriction of processing, data portability and objection (Art. 15–21 GDPR), as well as the right to lodge a complaint with a supervisory authority, e.g. the Data Protection Commissioner of Lower Saxony (Die Landesbeauftragte für den Datenschutz Niedersachsen), Prinzenstraße 5, 30159 Hannover, Germany.</span></p>
+</main>
+<footer>
+  <div class="wrap">
+    <span><span class="de" lang="de">© campus COLLECTIVE – Liste 7 zur 23. StuRa-Wahl an der LUH</span><span class="en" lang="en">© campus COLLECTIVE – List 7 for the 23rd StuRa election at LUH</span></span>
+    <a href="index.html"><span class="de" lang="de">Zur Startseite</span><span class="en" lang="en">Back to home</span></a>
+  </div>
+</footer>
+<script>
+(function(){
+  var T={de:{t:"Impressum – campus COLLECTIVE (Liste 7)",a:"Switch to English"},en:{t:"Legal notice – campus COLLECTIVE (List 7)",a:"Zu Deutsch wechseln"}};
+  var root=document.documentElement, btn=document.getElementById("lang");
+  function apply(){var L=T[root.lang];document.title=L.t;btn.setAttribute("aria-label",L.a);btn.title=L.a}
+  btn.addEventListener("click",function(){root.lang=root.lang==="de"?"en":"de";try{localStorage.setItem("cc-lang",root.lang)}catch(e){}apply()});
+  apply();
+})();
+</script>
+</body>
+</html>
