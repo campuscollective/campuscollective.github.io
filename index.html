@@ -8,7 +8,7 @@
 if(l!=="de"&&l!=="en"){l=/^de/i.test(navigator.language||"de")?"de":"en"}
 document.documentElement.lang=l})();
 </script>
-<title>campus COLLECTIVE (Liste 7) – Wahlprogramm zur 23. StuRa-Wahl an der LUH</title>
+<title>campus COLLECTIVE (Liste 7) – Wahlprogramm zur 23. Wahl des Studentischen Rates an der Leibniz Universität Hannover</title>
 <meta name="description" content="Das Wahlprogramm von Liste 7, campus COLLECTIVE, zur 23. StuRa-Wahl an der Leibniz Universität Hannover: bezahlbar, demokratisch, offen und solidarisch.">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -87,7 +87,7 @@ html[lang="de"] #lang .l-de,html[lang="en"] #lang .l-en{background:#B23A3E;color
   /* Englisch hat Unterlängen (g, y): Text etwas höher setzen, damit er optisch mittig wirkt */
   html[lang="en"] .stripes>span{padding-top:.24em;padding-bottom:.34em}
 }
-.hero h1{font:500 clamp(1.2rem,2.6vw,1.6rem)/1.15 var(--head);margin:0 0 14px;max-width:40ch}
+.hero h1{font-family:"League Spartan","Helvetica Neue",Arial,sans-serif;font-weight:700;font-size:clamp(1.3rem,2.9vw,1.8rem);line-height:1.15;margin:0 0 14px;max-width:40ch}
 .hero p.lead{max-width:62ch;color:var(--muted);margin:0 0 24px}
 .btn{display:inline-block;background:var(--ink);color:var(--bg);font-weight:600;padding:12.75px 22px 11.25px;text-decoration:none;border-radius:6px}
 .btn:hover{background:#B23A3E;color:#fff}
@@ -190,6 +190,10 @@ html[lang="de"] .en,html[lang="en"] .de{display:none}
   nav .navig,nav .menubtn,nav .navvote.wahl-link{width:40px}
   #lang span{padding:7px 7px 5px}
 }
+@media (max-width:600px){
+  .supporters ul{row-gap:16px}
+  .supporters li{gap:8px}
+}
 </style>
 </head>
 <body id="top">
@@ -218,7 +222,7 @@ html[lang="de"] .en,html[lang="en"] .de{display:none}
 <header class="hero">
   <div class="wrap">
     <img class="hero-logo" src="logo.png" alt="campus COLLECTIVE" width="420" height="196">
-    <p class="kicker"><span class="de" lang="de">Wahlprogramm zur 23. StuRa-Wahl an der LUH</span><span class="en" lang="en">Election manifesto for the 23rd StuRa election at LUH</span></p>
+    <p class="kicker"><span class="de" lang="de">Wahlprogramm zur 23. Wahl des Studentischen Rates an der Leibniz Universität Hannover</span><span class="en" lang="en">Election manifesto for the 23rd election of the Student Council at Leibniz University Hannover</span></p>
     <div class="stripes" aria-hidden="true"><span><span class="de" lang="de">Gemeinsam.</span><span class="en" lang="en">Together.</span></span><span><span class="de" lang="de">Solidarisch.</span><span class="en" lang="en">In solidarity.</span></span><span><span class="de" lang="de">Studentisch.</span><span class="en" lang="en">By students.</span></span></div>
     <h1><span class="de" lang="de">Gemeinsam. Solidarisch. Studentisch.<br>Eine Hochschule für alle Studierenden.</span><span class="en" lang="en">Together. In solidarity. By students.<br>A university for all students.</span></h1>
     <p class="lead"><span class="de" lang="de">Wir sind eine Liste aus verschiedenen Bündnissen, Gruppen und Einzelpersonen, die an der Uni aktiv sind. Was uns eint: Wir wollen eine Hochschule, die für alle Studierenden da ist – bezahlbar, demokratisch, offen und solidarisch. Dazu braucht es eine Hochschulpolitik, die zusammenarbeitet, statt sich gegenseitig auszubremsen.</span><span class="en" lang="en">We are a list made up of various alliances, groups and individuals who are active at the university. What unites us: we want a university that is there for all students – affordable, democratic, open and in solidarity. This requires a university politics that works together instead of holding each other back.</span></p>
